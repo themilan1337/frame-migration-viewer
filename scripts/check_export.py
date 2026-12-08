@@ -67,8 +67,9 @@ def main() -> None:
         written = write_fits(Path(tmp) / "writer.json", grid, records, samples=coord, outline=outer, cv_lambda_m=113.0)
         assert load(Path(tmp) / "writer.json") == written
     assert written["edges"] == doc["edges"], "writer and snippet disagree on the edge list"
-    for a, b in zip(written["fits"], doc["fits"]):
-        assert a["lambda_m"] == b["lambda_m"]
+    by_lambda = {f["lambda_m"]: f for f in doc["fits"]}  # the writer sorts fits by penalty, the snippet does not
+    for a in written["fits"]:
+        b = by_lambda[a["lambda_m"]]
         worst = max(abs(x / y - 1) for x, y in zip(a["m"], b["m"]))
         print(f"lambda_m={a['lambda_m']}: write_fits vs snippet, largest relative difference {worst:.1e}")
         assert worst < 1e-4, worst
