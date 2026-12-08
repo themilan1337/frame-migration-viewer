@@ -15,6 +15,7 @@ keywords:
 authors:
   - family-names: Gorislavets
     given-names: Milan
+    affiliation: "Independent researcher, Kazakhstan"
 references:
   - type: article
     title: "FRAME: Fine-Resolution Asymmetric Migration Estimation"

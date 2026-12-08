@@ -19,14 +19,14 @@ Licence texts for copied source and fonts are in `licenses/`. FRAME itself is no
 | motion | MIT | slider spring, travelling tab pill, reduced-motion setting |
 | @number-flow/react | MIT | animated numeric readouts |
 | katex | MIT, Copyright (c) 2013-2020 Khan Academy and other contributors (`licenses/katex-LICENSE.txt`) | formulas typeset at build time (`site/vite-plugin-katex.ts`); only its CSS and woff2 fonts reach the build |
-| class-variance-authority | Apache-2.0 | variants in the tabs component |
+| class-variance-authority | Apache-2.0, Copyright 2022 Joe Bell (`licenses/class-variance-authority-LICENSE.txt`) | variants in the tabs component |
 | cn, tw-animate-css, shadcn (`shadcn/tailwind.css`) | MIT | class merging, animation utilities, Radix state variants |
 | tailwindcss, @tailwindcss/vite | MIT | styles |
-| @iconify/tailwind4, @iconify-json/hugeicons | MIT | icons (Hugeicons free set) as CSS masks; four icons reach the build |
+| @iconify/tailwind4, @iconify-json/hugeicons | MIT (the icon set's `info.json` says MIT; upstream https://github.com/hugeicons/hugeicons, `LICENSE.md`, Copyright (c) 2025 Hugeicons, in `licenses/hugeicons-LICENSE.txt`) | icons (Hugeicons free set) as CSS masks; four icons reach the build (alert-02, information-circle, moon-02, sun-03) |
 | @fontsource-variable/inter, @fontsource-variable/plus-jakarta-sans, @fontsource/ibm-plex-mono | SIL OFL 1.1 (`licenses/OFL-*.txt`) | self-hosted fonts |
 | typescript (Apache-2.0), vite, vitest, oxlint, @vitejs/plugin-react (MIT) | | build, test and lint tools (development only) |
 
-Build-only transitive packages such as lightningcss (MPL-2.0) and caniuse-lite (CC-BY-4.0) are not part of the built page.
+The other packages that reach the built page through these (Radix and Floating UI helpers, `tslib`) are MIT or 0BSD; `site/package-lock.json` lists them all. Build-only transitive packages such as lightningcss (MPL-2.0) and caniuse-lite (CC-BY-4.0) are not part of the built page.
 
 ## Fonts
 
@@ -36,5 +36,5 @@ Inter and Plus Jakarta Sans (variable) and IBM Plex Mono 400, from the Fontsourc
 
 | File | Content | Source and licence |
 |---|---|---|
-| `wolf-frame.json` | Grid (79 cells), 398 directed edges, rates of 20 fits, 108 sample coordinates and the habitat outline, in this repository's format | Fitted here with FRAME (https://github.com/NovembreLab/FRAME, MIT) on the gray wolf example data that FRAME ships: the corrected data set of Shastry, Musiani and Novembre (2025), Dryad https://doi.org/10.5061/dryad.p8cz8wb18 (CC0 1.0), derived from Schweizer et al. (2016), Dryad https://doi.org/10.5061/dryad.c9b25 (CC0 1.0). Licences read through the Dryad API on 8 Dec 2026. Genotypes are not included. |
+| `wolf-frame.json` | Grid (79 cells), 398 directed edges, rates of 20 fits, 108 sample coordinates and the habitat outline, in this repository's format | Fitted here with FRAME (https://github.com/NovembreLab/FRAME, MIT) on the gray wolf example data that FRAME ships: the corrected data set of Shastry, Musiani and Novembre (2025), Dryad https://doi.org/10.5061/dryad.p8cz8wb18 (CC0 1.0), derived from Schweizer et al. (2016), Dryad https://doi.org/10.5061/dryad.c9b25 (CC0 1.0). Licences read through the Dryad API on 8 Dec 2026. The five files FRAME ships in `frame/data/` (`wolf.bed`, `.bim`, `.fam`, `.coord`, `.outer`, at commit 98abf4b) have the same SHA-256 as the Dryad record's `wolvesadmix_corrected.*` files (checked 8 Dec 2026). Genotypes are not included. |
 | `land.json` | Land outlines, simplified | Natural Earth 1:50m land polygons, public domain, https://www.naturalearthdata.com/ |

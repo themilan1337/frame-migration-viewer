@@ -89,7 +89,7 @@ python scripts/check_export.py         # fits two penalties and checks that snip
 
 ```sh
 pip install -e ".[dev]" && ruff check . && pytest           # Python: writer, validator, penalty check, command line
-cd site && npm ci && npm run check                          # oxlint, vitest (viewer data code), type check, build
+cd site && npm ci && npm run check                          # oxlint, vitest (viewer data code), type check, build; needs Node 22.12 or newer (vitest)
 ```
 
 CI runs both on every push (`.github/workflows/ci.yml`).
@@ -106,7 +106,7 @@ CI runs both on every push (`.github/workflows/ci.yml`).
 
 ## Data and licences
 
-The code is MIT, the same licence as FRAME ([github.com/NovembreLab/FRAME](https://github.com/NovembreLab/FRAME), `LICENSE.txt`). `site/public/data/wolf-frame.json` holds fitted rates, grid, sample coordinates and the habitat outline for FRAME's wolf data, which FRAME ships as the corrected data set of Shastry, Musiani and Novembre (2025), [Dryad doi:10.5061/dryad.p8cz8wb18](https://doi.org/10.5061/dryad.p8cz8wb18), derived from Schweizer et al. (2016), [Dryad doi:10.5061/dryad.c9b25](https://doi.org/10.5061/dryad.c9b25); both Dryad records are CC0 1.0. No genotypes are included. `land.json` is Natural Earth (public domain). Copied interface components, fonts and packages are listed in `THIRD_PARTY.md`.
+The code is MIT, the same licence as FRAME ([github.com/NovembreLab/FRAME](https://github.com/NovembreLab/FRAME), `LICENSE.txt`). `site/public/data/wolf-frame.json` holds fitted rates, grid, sample coordinates and the habitat outline for FRAME's wolf data, which FRAME ships as the corrected data set of Shastry, Musiani and Novembre (2025), [Dryad doi:10.5061/dryad.p8cz8wb18](https://doi.org/10.5061/dryad.p8cz8wb18) (FRAME's five wolf files are byte-identical to that record's `wolvesadmix_corrected` files), derived from Schweizer et al. (2016), [Dryad doi:10.5061/dryad.c9b25](https://doi.org/10.5061/dryad.c9b25); both Dryad records are CC0 1.0. No genotypes are included. `land.json` is Natural Earth (public domain). Copied interface components, fonts and packages are listed in `THIRD_PARTY.md`.
 
 ## Cite
 
