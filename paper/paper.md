@@ -16,7 +16,6 @@ date: 8 December 2026
 bibliography: paper.bib
 ---
 
-
 # Summary
 
 FRAME estimates directed, asymmetric migration rates between the cells of a spatial grid from genotype data [@shen2026frame]. Its result is a migration matrix `M` on a `SpatialDiGraph` object, fitted at a chosen smoothing penalty `lamb_m`. FRAME 1.0.0 has no function that saves a fit, and its own plots are static figures. FRAME migration viewer adds three small pieces. A Python writer (standard library only) reads `M` right after a fit and writes the grid, the directed edge list and the rates of any number of fits to one JSON file. A static web viewer reads that file in the browser, draws one arrow per pair of neighbouring cells with a slider over the penalty, and shows both rates and their ratio on hover. A command-line penalty check counts, for each penalty, how many cell pairs are asymmetric and how many net directions differ from a reference fit. The repository includes FRAME's gray wolf data refitted at 20 penalties as a worked example.
@@ -40,7 +39,6 @@ The penalty check works on cell pairs that have an edge in both directions. For 
 # Research impact statement
 
 At the time of writing the software has one documented use: the worked example in the repository, which refits FRAME's gray wolf data [@schweizer2016wolves; @shastry2025data] at the 20 penalties of FRAME's own cross-validation grid. The graph has 79 cells and 199 pairs with an edge both ways. At the cross-validated penalty of 0.0183, 90 pairs have a fold of at least 2, and one grid step on either side reverses the net direction of 10 and 14 pairs, of which 0 and 3 are among those 90. At the strongest penalties no pair has a fold of 2. These numbers illustrate how the check reads; they are not a finding about wolves. The code is tested on every push. No use outside the development team is documented yet, so we make no claim of wider adoption.
-
 
 # Acknowledgements
 

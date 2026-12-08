@@ -10,7 +10,7 @@ The example is FRAME's own gray wolf data (108 individuals, 17,729 SNPs), refitt
 
 ## Three-minute test path
 
-Needs Python 3.10 or newer and, for the viewer, Node 20 or newer.
+Needs Python 3.10 or newer and, for the viewer, Node 20.19 or newer (or 22.12 or newer).
 
 ```sh
 git clone https://github.com/themilan1337/frame-migration-viewer
@@ -65,7 +65,7 @@ frame-viewer check fits.json --csv check.csv      # also write the table
 
 For each fit it prints, over the cell pairs that have an edge both ways: the median and largest fold (larger rate divided by smaller), the number of pairs with fold at least 2, the number of pairs whose net direction differs from the reference fit ("flips"), and how many of those flips are among the reference fit's two-fold pairs. The same function is `frame_viewer.summarize(doc, reference_lambda)`.
 
-On the example, at the cross-validated `lambda_m = 0.0183` (the value printed by the Example notebook) 90 of 199 pairs have a fold of at least 2, the median fold is 1.83 and the largest is 83. One grid step either side (0.00886 and 0.0379) 10 and 14 pairs reverse their net direction, and 0 and 3 of the 90 two-fold pairs do. By `lambda_m = 54.6` no pair is two-fold. The full table is `results/lambda_summary.csv` is the full table, written by `scripts/export_viewer.py` and checked against the Python code in `tests/test_cli.py` and against the page's code in `site/src/lib/frame.test.ts`.
+On the example, at the cross-validated `lambda_m = 0.0183` (the value printed by the Example notebook) 90 of 199 pairs have a fold of at least 2, the median fold is 1.83 and the largest is 83. One grid step either side (0.00886 and 0.0379) 10 and 14 pairs reverse their net direction, and 0 and 3 of the 90 two-fold pairs do. By `lambda_m = 54.6` no pair is two-fold. The full table is `results/lambda_summary.csv`, written by `scripts/export_viewer.py` and checked against the Python code in `tests/test_cli.py` and against the page's code in `site/src/lib/frame.test.ts`.
 
 ## Re-create the example
 
