@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite FRAME as well."
+title: "FRAME migration viewer"
+type: software
+version: 0.1.0
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/themilan1337/frame-migration-viewer"
+abstract: "Writes fitted FRAME migration rates to one JSON file, draws them as arrows on a map with a smoothing-penalty slider, and checks how stable the asymmetries are across penalties."
+keywords:
+  - population genetics
+  - migration
+  - FRAME
+  - visualization
+authors:
+  - family-names: Gorislavets
+    given-names: Milan
+references:
+  - type: article
+    title: "FRAME: Fine-Resolution Asymmetric Migration Estimation"
+    authors:
+      - family-names: Shen
+        given-names: Hao
+      - family-names: Novembre
+        given-names: John
+    journal: "Nature Communications"
+    volume: 17
+    issue: 7891
+    year: 2026
+    doi: "10.1038/s41467-026-74129-2"
