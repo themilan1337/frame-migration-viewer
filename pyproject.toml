@@ -1,6 +1,6 @@
 [project]
 name = "frame-migration-viewer"
-version = "0.1.0"
+version = "0.1.1"
 description = "Write fitted FRAME migration rates to one JSON file, view them as arrows on a map, and check how stable the asymmetries are across smoothing penalties"
 readme = "README.md"
 license = "MIT"

@@ -13,7 +13,7 @@ from frame_viewer.export import (
     write_fits,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = [
     "FORMAT",
     "VERSION",

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1, 2026-12-08
+
+- `scripts/check_export.py` compares fits by penalty.
+- Licence texts for the bundled Hugeicons icons and class-variance-authority in `licenses/`; `THIRD_PARTY.md` lists them.
+- README: the Node versions the viewer and its tests need, and a repeated phrase about the full penalty table fixed.
+- `CITATION.cff`: the author's affiliation, and the FRAME article cited by its number.
+
 ## 0.1.0, 2026-12-08
 
 First release.

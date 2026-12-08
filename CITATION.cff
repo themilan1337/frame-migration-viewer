@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below, and cite FRAME as well."
 title: "FRAME migration viewer"
 type: software
-version: 0.1.0
+version: 0.1.1
 date-released: "2026-12-08"
 license: MIT
 repository-code: "https://github.com/themilan1337/frame-migration-viewer"
