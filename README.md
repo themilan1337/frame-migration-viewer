@@ -32,8 +32,8 @@ Install the package in the environment where FRAME runs (`pip install /path/to/f
 from frame_viewer import record, write_fits
 
 records = []
-for lamb in [0.0183, 0.0379, 0.0785]:                       # your penalties
-    sp_digraph.fit(lamb_m=lamb, factr=1e7)                  # as in FRAME's Example notebook
+for lamb in [0.0183, 0.0379, 0.0785]:  # your penalties
+    sp_digraph.fit(lamb_m=lamb, factr=1e7)  # as in FRAME's Example notebook
     records.append(record(sp_digraph, lamb))
 
 write_fits("fits.json", grid, records, samples=coord, outline=outer, cv_lambda_m=0.0183)
