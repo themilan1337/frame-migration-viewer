@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="FRAME's fitted migration rates for the gray wolf example, drawn as arrows on a map across twenty smoothing penalties, with a loader for your own fits." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>FRAME migration viewer</title>
+    <!-- A plain script on purpose: it must set the theme before first paint (Vite notes it cannot bundle it; expected). -->
+    <script src="./theme-init.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><p style="max-width:40rem;margin:2rem auto;font:16px/1.5 sans-serif">This viewer draws its map in the browser. Please turn on JavaScript.</p></noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
